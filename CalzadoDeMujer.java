@@ -39,4 +39,25 @@ public class CalzadoDeMujer {
             tieneTacon = true;
         }
     }
+    
+    public void imprimirEstado() {
+        System.out.print("Tipo: " + tipoDeCalzado + " | Talla: " + tallaDePie + " EU");
+        
+        if(tieneTacon) {
+            System.out.print(" | Tacon: Sí");
+        }
+        else {
+            System.out.print(" | Tacon: No");
+        }
+    }
+    
+    public String obtenerEstado() {
+        String tacon = "No";
+        
+        if(tieneTacon) {
+            tacon = "Sí";
+        }
+        
+        return "Tipo: " + tipoDeCalzado + " | Talla: " + tallaDePie + " EU | Tacon: " + tacon;
+    }
 }
