@@ -32,6 +32,11 @@ public class CalzadoDeMujer {
     }
     
     public void cambiarTacon() {
-        tieneTacon = !tieneTacon;
+        if(tieneTacon == true) {
+            tieneTacon = false;
+        }
+        else {
+            tieneTacon = true;
+        }
     }
 }
